@@ -17,6 +17,53 @@ main {
   overflow: hidden;
 }
 
+#images {
+  display: grid;
+  flex: 1;
+  gap: 1rem;
+  grid-auto-rows: minmax(0, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  min-height: 0;
+}
+
+#images img {
+  grid-column: span 2;
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+#images:has(> :only-child) img {
+  grid-column: span 6;
+}
+
+#images:has(> :nth-child(2):last-child) img,
+#images:has(> :nth-child(4):last-child) img {
+  grid-column: span 3;
+}
+
+@media (orientation: landscape) {
+  #images:has(> :nth-child(5):last-child) img:nth-child(4) {
+    grid-column: 2 / span 2;
+  }
+}
+
+@media (orientation: portrait) {
+  #images:has(> :nth-child(2):last-child) img,
+  #images:has(> :nth-child(3):last-child) img {
+    grid-column: span 6;
+  }
+
+  #images:has(> :nth-child(5):last-child) img,
+  #images:has(> :nth-child(6):last-child) img {
+    grid-column: span 3;
+  }
+
+  #images:has(> :nth-child(5):last-child) img:nth-child(5) {
+    grid-column: span 6;
+  }
+}
+
 #next-slide {
   font-size: 1.5rem;
   margin-top: auto;

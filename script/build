@@ -5,6 +5,8 @@ require 'erb'
 require 'fileutils'
 require 'yaml'
 
+MAX_IMAGES_PER_SLIDE = 6
+
 FileUtils.rm_rf(Dir.glob('build/*'))
 FileUtils.mkdir_p('build')
 FileUtils.cp_r('assets/.', 'build')
@@ -31,10 +33,14 @@ def generate_narcissism
     slide_number = index + 1
     has_next_slide = slide_number < achievements.length
     page_title = "narcissism - #{slide_number}"
+    images = achievement.fetch('images', [])
+
+    raise "Slide #{slide_number} has more than #{MAX_IMAGES_PER_SLIDE} images" if images.length > MAX_IMAGES_PER_SLIDE
 
     html = render_view(
       'slide',
       sentence: achievement['sentence'],
+      images:,
       slide_number:,
       has_next_slide:,
       page_title:,

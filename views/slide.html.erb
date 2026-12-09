@@ -1,5 +1,16 @@
 <p id="sentence"><%= sentence %></p>
 
+<% unless images.empty? %>
+  <div id="images">
+    <% images.each do |image| %>
+      <img
+        alt="<%= ERB::Util.html_escape(image["alt"]) %>"
+        src="<%= ERB::Util.html_escape(image["src"]) %>"
+      />
+    <% end %>
+  </div>
+<% end %>
+
 <p id="next-slide">
   <% if has_next_slide %>
     <a href="./<%= slide_number + 1 %>">next slide please</a>
