@@ -16,6 +16,11 @@
     <% if defined?(stylesheet) %>
       <link rel="stylesheet" href="<%= stylesheet %>" />
     <% end %>
+    <% if defined?(prefetch_urls) %>
+      <% prefetch_urls.each do |prefetch_url| %>
+        <link rel="prefetch" href="<%= ERB::Util.html_escape(prefetch_url) %>" />
+      <% end %>
+    <% end %>
   </head>
   <body>
     <main>

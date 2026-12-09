@@ -34,6 +34,7 @@ def generate_narcissism
     has_next_slide = slide_number < achievements.length
     page_title = "narcissism - #{slide_number}"
     images = achievement.fetch('images', [])
+    next_slide_images = achievements.dig(index + 1, 'images') || []
 
     raise "Slide #{slide_number} has more than #{MAX_IMAGES_PER_SLIDE} images" if images.length > MAX_IMAGES_PER_SLIDE
 
@@ -44,7 +45,8 @@ def generate_narcissism
       slide_number:,
       has_next_slide:,
       page_title:,
-      stylesheet: '../styles/slides.css'
+      stylesheet: '../styles/slides.css',
+      prefetch_urls: next_slide_images.map { |image| image['src'] }
     )
     File.write("build/narcissism/#{slide_number}.html", html)
   end
