@@ -10,12 +10,15 @@ main {
 }
 
 #sentence {
+  font-size: 3rem;
+  overflow-wrap: break-word;
+}
+
+#sentence.truncated {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 10;
   display: -webkit-box;
-  font-size: 3rem;
   overflow: hidden;
-  overflow-wrap: break-word;
 }
 
 #images {

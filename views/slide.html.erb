@@ -1,4 +1,4 @@
-<p id="sentence"><%= sentence %></p>
+<p id="sentence"<% if truncate %> class="truncated"<% end %>><%= sentence %></p>
 
 <% unless images.empty? %>
   <div id="images">

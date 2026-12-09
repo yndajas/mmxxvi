@@ -41,6 +41,7 @@ def generate_narcissism
     html = render_view(
       'slide',
       sentence: achievement['sentence'],
+      truncate: achievement.fetch('truncate', false),
       images:,
       slide_number:,
       has_next_slide:,
