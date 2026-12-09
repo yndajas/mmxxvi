@@ -1,0 +1,25 @@
+#! /usr/bin/env ruby
+# frozen_string_literal: true
+
+require 'erb'
+require 'fileutils'
+
+FileUtils.rm_rf(Dir.glob('build/*'))
+FileUtils.mkdir_p('build')
+
+def render_view(view, locals = {})
+  view_template = File.read("views/#{view}.html.erb")
+  content = ERB.new(view_template).result_with_hash(locals)
+
+  layout_template = File.read('views/layout.html.erb')
+  ERB.new(layout_template).result_with_hash(locals.merge(content:))
+end
+
+def generate_index
+  html = render_view('index')
+  File.write('build/index.html', html)
+end
+
+generate_index
+
+puts 'nice one'
