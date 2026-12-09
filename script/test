@@ -1,0 +1,15 @@
+#!/bin/sh
+
+# script/test: Build the site and run the end-to-end tests against it.
+
+set -e
+
+script/build
+
+echo "==> Installing browsers for the end-to-end tests"
+
+npx playwright install chromium
+
+echo "==> Running the end-to-end tests"
+
+npx playwright test
