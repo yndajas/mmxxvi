@@ -1,0 +1,9 @@
+<p><%= sentence %></p>
+
+<p>
+  <% if has_next_slide %>
+    <a href="./<%= slide_number + 1 %>">next slide please</a>
+  <% else %>
+    <a href="..">we have to go back!</a>
+  <% end %>
+</p>

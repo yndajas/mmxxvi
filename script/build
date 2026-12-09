@@ -3,6 +3,7 @@
 
 require 'erb'
 require 'fileutils'
+require 'yaml'
 
 FileUtils.rm_rf(Dir.glob('build/*'))
 FileUtils.mkdir_p('build')
@@ -20,6 +21,28 @@ def generate_index
   File.write('build/index.html', html)
 end
 
+def generate_narcissism
+  FileUtils.mkdir_p('build/narcissism')
+
+  achievements = YAML.load_file('achievements.yml')
+
+  achievements.each_with_index do |achievement, index|
+    slide_number = index + 1
+    has_next_slide = slide_number < achievements.length
+    page_title = "narcissism - #{slide_number}"
+
+    html = render_view(
+      'slide',
+      sentence: achievement['sentence'],
+      slide_number:,
+      has_next_slide:,
+      page_title:
+    )
+    File.write("build/narcissism/#{slide_number}.html", html)
+  end
+end
+
 generate_index
+generate_narcissism
 
 puts 'nice one'
