@@ -21,6 +21,12 @@ main {
   overflow: hidden;
 }
 
+@media (max-width: 30rem) {
+  #sentence {
+    font-size: 2rem;
+  }
+}
+
 #images {
   display: grid;
   flex: 1;
