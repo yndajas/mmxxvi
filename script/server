@@ -1,0 +1,12 @@
+#!/bin/sh
+
+# script/server: Build the site, serve it locally, and rebuild it when files
+#                change.
+
+set -e
+
+script/build
+
+echo "==> Starting server and watching for file changes"
+
+(trap 'kill 0' SIGINT; npx http-server build & (fswatch -or script views | xargs -n1 -I{} script/build))
