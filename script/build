@@ -20,7 +20,7 @@ def render_view(view, locals = {})
 end
 
 def generate_index
-  html = render_view('index')
+  html = render_view('index', stylesheet: './styles/index.css')
   File.write('build/index.html', html)
 end
 
