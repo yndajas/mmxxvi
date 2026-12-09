@@ -13,6 +13,9 @@
     />
 
     <title><%= title %></title>
+    <% if defined?(stylesheet) %>
+      <link rel="stylesheet" href="<%= stylesheet %>" />
+    <% end %>
   </head>
   <body>
     <main>

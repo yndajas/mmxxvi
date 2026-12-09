@@ -1,0 +1,25 @@
+body {
+  height: calc(100dvh - 4rem);
+  margin: 2rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#sentence {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 10;
+  display: -webkit-box;
+  font-size: 3rem;
+  overflow: hidden;
+}
+
+#next-slide {
+  font-size: 1.5rem;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  text-align: right;
+}

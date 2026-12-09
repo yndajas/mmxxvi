@@ -7,6 +7,7 @@ require 'yaml'
 
 FileUtils.rm_rf(Dir.glob('build/*'))
 FileUtils.mkdir_p('build')
+FileUtils.cp_r('assets/.', 'build')
 
 def render_view(view, locals = {})
   view_template = File.read("views/#{view}.html.erb")
@@ -36,7 +37,8 @@ def generate_narcissism
       sentence: achievement['sentence'],
       slide_number:,
       has_next_slide:,
-      page_title:
+      page_title:,
+      stylesheet: '../styles/slides.css'
     )
     File.write("build/narcissism/#{slide_number}.html", html)
   end

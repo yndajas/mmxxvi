@@ -9,4 +9,4 @@ script/build
 
 echo "==> Starting server and watching for file changes"
 
-(trap 'kill 0' SIGINT; npx http-server build & (fswatch -or achievements.yml script views | xargs -n1 -I{} script/build))
+(trap 'kill 0' SIGINT; npx http-server build & (fswatch -or achievements.yml assets script views | xargs -n1 -I{} script/build))
