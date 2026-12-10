@@ -13,8 +13,10 @@
     />
 
     <title><%= title %></title>
-    <% if defined?(stylesheet) %>
-      <link rel="stylesheet" href="<%= stylesheet %>" />
+    <% if defined?(stylesheets) %>
+      <% stylesheets.each do |stylesheet| %>
+        <link rel="stylesheet" href="<%= stylesheet %>" />
+      <% end %>
     <% end %>
     <% if defined?(prefetch_urls) %>
       <% prefetch_urls.each do |prefetch_url| %>

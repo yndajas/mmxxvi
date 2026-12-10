@@ -22,7 +22,7 @@ def render_views(views, locals = {})
 end
 
 def generate_index
-  html = render_views(['index'], stylesheet: './styles/index.css')
+  html = render_views(['index'], stylesheets: ['./styles/index.css'])
   File.write('build/index.html', html)
 end
 
@@ -48,7 +48,10 @@ def generate_narcissism
       slide_number:,
       has_next_slide:,
       page_title:,
-      stylesheet: '../styles/slides.css',
+      stylesheets: [
+        '../styles/slides.css',
+        '../styles/slides/presentation.css'
+      ],
       prefetch_urls: next_slide_images.map { |image| image['src'] }
     )
     File.write("build/narcissism/#{slide_number}.html", html)
