@@ -58,7 +58,32 @@ def generate_narcissism
   end
 end
 
+def generate_nihongo
+  FileUtils.mkdir_p('build/nihongo')
+
+  views = Dir.children('views/nihongo')
+
+  views.each do |nihongo_view|
+    slide_number = nihongo_view[/\d+/].to_i
+    has_next_slide = slide_number < views.length
+    page_title = "nihongo - #{slide_number}"
+
+    html = render_views(
+      ["nihongo/#{slide_number}", 'slides/_navigation'],
+      slide_number:,
+      has_next_slide:,
+      page_title:,
+      stylesheets: [
+        '../styles/slides.css',
+        '../styles/slides/quiz.css'
+      ]
+    )
+    File.write("build/nihongo/#{slide_number}.html", html)
+  end
+end
+
 generate_index
 generate_narcissism
+generate_nihongo
 
 puts 'nice one'

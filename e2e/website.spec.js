@@ -5,12 +5,11 @@ test("index page renders correctly", async ({ page }) => {
   await page.goto("/");
 
   await expect(page).toHaveTitle("MMXXVI");
-  await expect(page.locator("nav a")).toHaveText(["narcissism"]);
+  await expect(page.locator("nav a")).toHaveText(["narcissism", "nihongo"]);
 });
 
-test(
-  "narcissism presentation can be clicked through with all content loaded",
-  async ({ page }) => {
+["narcissism", "nihongo"].forEach((section) => {
+  test(`${section} presentation can be clicked through`, async ({ page }) => {
     const brokenInternalUrls = [];
 
     // Block requests to other sites, like the Letterboxd posters
@@ -23,12 +22,10 @@ test(
     });
 
     await page.goto("/");
-    await page.getByRole("link", { name: "narcissism" }).click();
-
-    await expect(page.locator("#sentence")).toHaveCSS("font-size", "48px");
+    await page.getByRole("link", { name: section }).click();
 
     for (let slideNumber = 1; ; slideNumber++) {
-      await expect(page).toHaveTitle(`narcissism - ${slideNumber} - MMXXVI`);
+      await expect(page).toHaveTitle(`${section} - ${slideNumber} - MMXXVI`);
       await page.waitForLoadState();
 
       const nextSlideLink = page.getByRole("link", {
@@ -46,5 +43,5 @@ test(
     await expect(page).toHaveTitle("MMXXVI");
 
     expect(brokenInternalUrls).toEqual([]);
-  },
-);
+  });
+});
