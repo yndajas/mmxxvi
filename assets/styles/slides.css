@@ -9,9 +9,8 @@ main {
   height: 100%;
 }
 
-#next-slide {
+nav {
   font-size: 1.5rem;
   margin-top: auto;
   padding-top: 1.5rem;
-  text-align: right;
 }

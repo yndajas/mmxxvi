@@ -22,7 +22,10 @@ def render_views(views, locals = {})
 end
 
 def generate_index
-  html = render_views(['index'], stylesheets: ['./styles/index.css'])
+  html = render_views(
+    ['index'],
+    stylesheets: ['./styles/main.css', './styles/index.css']
+  )
   File.write('build/index.html', html)
 end
 
@@ -49,6 +52,7 @@ def generate_narcissism
       has_next_slide:,
       page_title:,
       stylesheets: [
+        '../styles/main.css',
         '../styles/slides.css',
         '../styles/slides/presentation.css'
       ],
@@ -74,6 +78,7 @@ def generate_nihongo
       has_next_slide:,
       page_title:,
       stylesheets: [
+        '../styles/main.css',
         '../styles/slides.css',
         '../styles/slides/quiz.css'
       ]
