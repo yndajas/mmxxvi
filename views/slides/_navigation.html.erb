@@ -1,6 +1,13 @@
 <nav>
   <ul role="list">
     <li>
+      <% if slide_number == 1 %>
+        <a href="..">we have to go back!</a>
+      <% else %>
+        <a href="./<%= slide_number - 1 %>">mulligan</a>
+      <% end %>
+    </li>
+    <li>
       <% if has_next_slide %>
         <a href="./<%= slide_number + 1 %>">next slide please</a>
       <% else %>
