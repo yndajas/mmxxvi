@@ -11,16 +11,18 @@ FileUtils.rm_rf(Dir.glob('build/*'))
 FileUtils.mkdir_p('build')
 FileUtils.cp_r('assets/.', 'build')
 
-def render_view(view, locals = {})
-  view_template = File.read("views/#{view}.html.erb")
-  content = ERB.new(view_template).result_with_hash(locals)
+def render_views(views, locals = {})
+  content = views.map do |view|
+    view_template = File.read("views/#{view}.html.erb")
+    ERB.new(view_template).result_with_hash(locals)
+  end.join("\n")
 
   layout_template = File.read('views/layout.html.erb')
   ERB.new(layout_template).result_with_hash(locals.merge(content:))
 end
 
 def generate_index
-  html = render_view('index', stylesheet: './styles/index.css')
+  html = render_views(['index'], stylesheet: './styles/index.css')
   File.write('build/index.html', html)
 end
 
@@ -38,8 +40,8 @@ def generate_narcissism
 
     raise "Slide #{slide_number} has more than #{MAX_IMAGES_PER_SLIDE} images" if images.length > MAX_IMAGES_PER_SLIDE
 
-    html = render_view(
-      'slide',
+    html = render_views(
+      %w[slides/_presentation_content slides/_navigation],
       sentence: achievement['sentence'],
       truncate: achievement.fetch('truncate', false),
       images:,
