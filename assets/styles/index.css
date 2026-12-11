@@ -1,5 +1,13 @@
+main p {
+  align-self: center;
+  font-size: 1.5rem;
+  max-width: 600px;
+  text-align: center;
+}
+
 nav {
   align-content: center;
+  flex: 1;
   font-size: 2rem;
   height: calc(100dvh - 2rem);
 }

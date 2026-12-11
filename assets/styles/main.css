@@ -1,3 +1,14 @@
+body {
+  height: calc(100dvh - 4rem);
+  margin: 2rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
 nav ul {
   display: flex;
   flex-wrap: wrap;
