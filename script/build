@@ -32,21 +32,21 @@ end
 def generate_narcissism
   FileUtils.mkdir_p('build/narcissism')
 
-  achievements = YAML.load_file('achievements.yml')
+  slides = YAML.load_file('data/narcissism.yml')
 
-  achievements.each_with_index do |achievement, index|
+  slides.each_with_index do |slide, index|
     slide_number = index + 1
-    has_next_slide = slide_number < achievements.length
+    has_next_slide = slide_number < slides.length
     page_title = "narcissism - #{slide_number}"
-    images = achievement.fetch('images', [])
-    next_slide_images = achievements.dig(index + 1, 'images') || []
+    images = slide.fetch('images', [])
+    next_slide_images = slides.dig(index + 1, 'images') || []
 
     raise "Slide #{slide_number} has more than #{MAX_IMAGES_PER_SLIDE} images" if images.length > MAX_IMAGES_PER_SLIDE
 
     html = render_views(
       %w[slides/_presentation_content slides/_navigation],
-      sentence: achievement['sentence'],
-      truncate: achievement.fetch('truncate', false),
+      sentence: slide['sentence'],
+      truncate: slide.fetch('truncate', false),
       images:,
       slide_number:,
       has_next_slide:,
