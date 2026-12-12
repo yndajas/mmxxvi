@@ -29,19 +29,21 @@ def generate_index
   File.write('build/index.html', html)
 end
 
-def generate_narcissism
-  FileUtils.mkdir_p('build/narcissism')
+def generate_presentation(name)
+  FileUtils.mkdir_p("build/#{name}")
 
-  slides = YAML.load_file('data/narcissism.yml')
+  slides = YAML.load_file("data/#{name}.yml")
 
   slides.each_with_index do |slide, index|
     slide_number = index + 1
     has_next_slide = slide_number < slides.length
-    page_title = "narcissism - #{slide_number}"
+    page_title = "#{name} - #{slide_number}"
     images = slide.fetch('images', [])
     next_slide_images = slides.dig(index + 1, 'images') || []
 
-    raise "Slide #{slide_number} has more than #{MAX_IMAGES_PER_SLIDE} images" if images.length > MAX_IMAGES_PER_SLIDE
+    if images.length > MAX_IMAGES_PER_SLIDE
+      raise "Slide #{name}:#{slide_number} has more than #{MAX_IMAGES_PER_SLIDE} images"
+    end
 
     html = render_views(
       %w[slides/_presentation_content slides/_navigation],
@@ -58,7 +60,7 @@ def generate_narcissism
       ],
       prefetch_urls: next_slide_images.map { |image| image['src'] }
     )
-    File.write("build/narcissism/#{slide_number}.html", html)
+    File.write("build/#{name}/#{slide_number}.html", html)
   end
 end
 
@@ -88,7 +90,7 @@ def generate_nihongo
 end
 
 generate_index
-generate_narcissism
+generate_presentation('narcissism')
 generate_nihongo
 
 puts 'nice one'
