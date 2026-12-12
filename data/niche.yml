@@ -1,0 +1,112 @@
+- sentence: I have a lot of special interests
+- sentence: Some are pretty niche - but are they especially interesting to the outside world?
+- sentence: Some are less niche - but do I have anything especially interesting to say about them?
+- sentence: I like dry humour, very inside jokes, and wordplay
+- sentence: I like recurring motifs but I don't like tautologies
+- sentence: I like weird little games, weird little websites, weird little sounds, and weird little shows
+- sentence: I like 'How To with John Wilson'
+- sentence: I like tangents
+- sentence: I like games with a vibrant style and non-human creatures
+  images:
+    - alt: Bugsnax cover
+      src: https://upload.wikimedia.org/wikipedia/en/f/fa/Bugsnax_box_art.jpg
+    - alt: 'Ratchet and Clank: Rift Apart cover'
+      src: https://upload.wikimedia.org/wikipedia/en/a/a3/Ratchet_%26_Clank_-_Rift_Apart.png
+    - alt: Ocarina of Time cover
+      src: https://upload.wikimedia.org/wikipedia/en/7/7a/OcarinaofTime2026.jpeg
+    - alt: It Takes Two cover
+      src: https://upload.wikimedia.org/wikipedia/en/a/aa/It_Takes_Two_cover_art.png
+    - alt: Spyro Reignited Trilogy cover
+      src: https://upload.wikimedia.org/wikipedia/en/5/54/Spyro_Reignited_Trilogy.png
+    - alt: Big Hops cover
+      src: https://www.giantbomb.com/a/uploads/scale_super/0/1992/3749824-8947735019-libra.jpg
+- sentence: One of my favourite films of the last few years is Poor Things
+  images:
+    - alt: Poor Things poster
+      src: https://m.media-amazon.com/images/M/MV5BYWU2MjRjZTYtMjVkMS00MTBjLWFiMTAtYmZlYTk1YjkyMWFkXkEyXkFqcGc@._V1_.jpg
+- sentence: One of my favourite albums is Speakerboxxx/The Love Below
+  images:
+    - alt: Speakerboxxx cover
+      src: https://uk.rarevinyl.com/cdn/shop/products/outkast-speakerboxxx-the-love-below-plus-obi-japanese-promo-2-cd-album-double-set-bvca-28006-07-738140.jpg
+    - alt: The Love Below cover
+      src: https://uk.rarevinyl.com/cdn/shop/products/outkast-speakerboxxx-the-love-below-plus-obi-japanese-promo-2-cd-album-double-set-out2csp738140-738140b.jpg
+- sentence: One of my favourite chocolate brands is Otherly
+  images:
+    - alt: Various Otherly chocolate bars, all with colourful detailed art on their sleeves, usually of a surreal city scene
+      src: ../images/otherly.png
+- sentence: I suppose I often find joy in colour
+- sentence: I bought a book about colour combinations
+  images:
+    - alt: Front cover of the book 'A Dictionary of Color Combinations', including Japanese text
+      src: ../images/colour_combination_dictionary_1.png
+    - alt: Page of the book 'A Dictionary of Color Combinations', showing four colours that are meant to work together
+      src: ../images/colour_combination_dictionary_2.png
+- sentence: I made a website about the different ways of representing colour on the web
+  images:
+    - alt: Screenshot of a website with a block colour background showing RGB and hexadecimal representations for that colour and copy buttons next to them. Lower down it says you can click elsewhere or press space to randomise the colour, or hold to party. A link to the source code is at the bottom
+      src: ../images/colour_colour_colour.png
+- sentence: I used to dress all in colour
+  images:
+    - alt: Me with a bleached fringe and a floral shirt DJing in a dark venue
+      src: ../images/dj_1.png
+    - alt: Me with a light green fringe, taking a selfie, and wearing a block colour retro jacket, a light purple dress, and lots of colourful beaded jewellery
+      src: ../images/selfie_1.png
+    - alt: Me with a bleached fringe and a tie dye mesh t-shirt DJing in a bright venue with a big window behind me
+      src: ../images/dj_2.png
+    - alt: Me with short, slightly-raised hair, taking a bathroom selfie, and wearing a floral and frilly armless outfit
+      src: ../images/selfie_2.png
+    - alt: Me with a bleached fringe and a leapard-print meshy top DJing in a dark venue
+      src: ../images/dj_3.png
+    - alt: Me with a bleached fringe and makeup, taking a selfie (but you can't tell for sure that it's a selfie), and a blue snake-skin print top
+      src: ../images/selfie_3.png
+- sentence: Colours can be represented by photos
+- sentence: My photo collection includes pasta I didn't make
+  images:
+    - alt: Filled pasta - perhaps ravioli - with a white sauce and a green oil, plus green leaves and chilli
+      src: ../images/pasta_ripiena_1.png
+- sentence: Beans and petis pois?
+  images:
+    - alt: Thick beans with a few petit pois and black sesame seeds
+      src: ../images/beans_and_petit_pois.png
+- sentence: Sweet and sour tofu, fruit, and vegetables
+  images:
+    - alt: Short-grain rice with sweet and sour tofu, pineapple, apple, and probably carrot and a few other things
+      src: ../images/sweet_and_sour.png
+- sentence: Pasta I didn't make
+  images:
+    - alt: Filled and folded pasta in a thin translucent onion broth plus pumpkin seeds and sliced carrot
+      src: ../images/little_hollows_pasta.png
+- sentence: Beans and Juicy Marbles vegan steak
+  images:
+    - alt: A mushroom-based meaty steak covered and surrounded by beans
+      src: ../images/beans_and_juicy_marbles.png
+- sentence: Teriyaki tofu with garlic-infused broccoli
+  images:
+    - alt: Rich Teriyaki-coated tofu, garlic-infused broccoli, pickled ginger, and rice
+      src: ../images/teriyaki.png
+- sentence: Pasta I didn't make
+  images:
+    - alt: Filled pasta - perhaps ravioli - with crushed cherry tomatoes, I think artichoke, probably sage, and a thick orange/brown sauce with a green oil
+      src: ../images/pasta_ripiena_2.png
+- sentence: Beans deluxe
+  images:
+    - alt: Beans, peas, capers and black and white sesame seeds spread out on a plate
+      src: ../images/beans_deluxe.png
+- sentence: 'This doesn''t say ''bins'', it says ''beans'': /binz/'
+- sentence: 'This says ''colour'' in some kind of British accent and some kind of American accent: /kʌlə/ /kʌlər/'
+- sentence: 'This says ''bath'' in some kind of southern British accent and the correct way: /bɑːθ/ /bæθ/'
+- sentence: 'This says ''special interest'': /spɛʃəl ɪntrɛst/'
+- sentence: This is the IPA. Not Indian Pale Ale, but the International Phonetic Alphabet
+- sentence: 'I hate misinterpretation but I like homonymous initialisms like GF: girlfriend or gluten free?'
+- sentence: 'Like ASL: age/sex/location or American Sign Language?'
+- sentence: 'Like CBA: can''t be arsed, cost-benefit analysis, or collective bargaining agreement?'
+- sentence: 'Like BBL: be back later or Brazilian butt lift?'
+- sentence: 'In my own professional niche and head canon, MFA: multi-factor authentication or mother-fucking authentication?'
+- sentence: 'Like CBT: cognitive behavioural therapy or-'
+- sentence: 'Like LFG: let''s fucking go or looking for game?'
+- sentence: 'Like FFS: for fuck''s sake or facial feminisation surgery?'
+- sentence: 'I''ll leave you with a couple more little linguistic gifts, or as I don''t like to say: lingiftics'
+- sentence: RAS syndrome is where a combined acronym-word phrase includes rendundancy, such as 'PIN number' (personal identification number number), 'ATM machine' (automated teller machine machine), and 'RAS syndrome' (redundant acronym syndrome syndrome)
+- sentence: RAS syndrome is autological, meaning something that exemplifies its own meaning. Other examples include 'short', 'olde', 'unhyphenated', and 'pentasyllabic'
+- sentence: And that's all we've got time for
+- sentence: Goodnight and good luck out there

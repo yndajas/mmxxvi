@@ -91,6 +91,7 @@ end
 
 generate_index
 generate_presentation('narcissism')
+generate_presentation('niche')
 generate_nihongo
 
 puts 'nice one'

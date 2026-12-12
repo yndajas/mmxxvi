@@ -5,10 +5,14 @@ test("index page renders correctly", async ({ page }) => {
   await page.goto("/");
 
   await expect(page).toHaveTitle("MMXXVI");
-  await expect(page.locator("nav a")).toHaveText(["narcissism", "nihongo"]);
+  await expect(page.locator("nav a")).toHaveText([
+    "narcissism",
+    "niche",
+    "nihongo"
+  ]);
 });
 
-["narcissism", "nihongo"].forEach((section) => {
+["narcissism", "niche", "nihongo"].forEach((section) => {
   test(`${section} presentation can be clicked through`, async ({ page }) => {
     const brokenInternalUrls = [];
 
